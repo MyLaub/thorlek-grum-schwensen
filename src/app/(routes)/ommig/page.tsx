@@ -34,9 +34,8 @@ mennesker og lysten til at hjælpe har fulgt mig fra universitetet til psykotera
             Meditation har længe haft en central plads i mit liv, og jeg har siden 2016 deltaget i mange længere
 meditationsretræter i stilhed og fordybelse.
           </p>
-          <p>I den periode har jeg også boet et sammenhængende år i
-en ashram, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
-tillader.</p>
+          <p>I den periode har jeg også boet et sammenhængende år på en yoga og meditationsskole, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
+tillader. Under opholdet tilbragte jeg blandt andet 33 dage i træk i stilhed.  </p>
 <p>Jeg er studiemedlem af Dansk Psykoterapeutforening og arbejder efter deres etiske regler.</p>
         </Spalte>
       </StabletSektion>
