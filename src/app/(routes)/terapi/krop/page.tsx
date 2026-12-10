@@ -74,7 +74,7 @@ export default function Krop() {
       {/* billede tilføjes med: billede={{ src: "/assets/images/krop_xyz_tegning.webp", alt: "" }} */}
       <StabletSektion
         id="krop"
-        label="Krop"
+        label="Kropsorienteret psykoterapi"
         intro="Følelser er ikke kun noget, der foregår i hovedet, men også noget, der manifesterer sig i kroppen. Jeg
 vil derfor ofte invitere dig til at mærke, hvad der sker i kroppen, når vi taler om tingene."
      billeder={[{ src: "/assets/images/krop.webp", alt: "Middelalderlig illustration af et menneske med udstrakte arme i midten af kosmos", width: 960, height: 1416 }]}
