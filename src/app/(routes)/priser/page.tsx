@@ -28,7 +28,7 @@ export default function Priser() {
           
             <p className="text-sm italic md:text-base">*Gælder for studerende, ledige og pensionister. Hører du ikke til en af grupperne, men har svært ved at betale, er du velkommen til at kontakte mig og høre om muligheden for en reduceret pris.
           </p>
-          <p className="pt-4">
+          <p>
             Prisen ligger under markedsniveauet, da jeg er på fjerde og sidste år af psykoterapeutuddannelsen. Jeg har dog arbejdet med klienter siden 2025. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos erfarne
             terapeuter. Det er med til at sikre dig et kvalificeret forløb.
             </p>
