@@ -21,7 +21,7 @@ klienter siden 2025, både i egen praksis og som terapeut i Frivilligcenteret Fr
       >
         <Spalte>
           <p>
-            I forbindelse med mit terapeutiske arbejde og min uddannelse modtager jeg jævnligt supervision hos
+            I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos
 erfarne terapeuter. Derudover har jeg gennem mange år gået i egenterapi, hvor drømmearbejde har
 været en central del. Begge dele er med til at sikre dig et kvalificeret forløb.
           </p>
@@ -37,6 +37,7 @@ meditationsretræter i stilhed og fordybelse.
           <p>I den periode har jeg også boet et sammenhængende år i
 en ashram, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
 tillader.</p>
+<p>Jeg er studiemedlem af Dansk Psykoterapeutforening og arbejder efter deres etiske regler.</p>
         </Spalte>
       </StabletSektion>
    
@@ -50,7 +51,7 @@ tillader.</p>
         Vedfelt Instituttet
       </a>
       . Tilgangen er ressourceorienteret og bygger på jungiansk psykoterapi, gestaltterapi,
-kropspsykoterapi, tegneterapi og meditative øvelser og har særligt fokus på det ubevidste og
+kropspsykoterapi, dynamisk tegneterapi og meditative øvelser og har særligt fokus på det ubevidste og
 drømmearbejde.
     </>
   }
@@ -67,7 +68,7 @@ analytiker og var medstifter af C.G. Jung Instituttet i København.</p>
           <p>Han er kendt for sit omfattende
 forfatterskabom bevidsthed, drømme og ubevidst intelligens, herunder det internationalt anerkendte
 værk “Drømmenes dimensioner”.
-          Både Ole og Lene var gennem mange år i intensiv træning hos
+          Både Ole og Lene var gennem mange år i træning hos
 meditationslæreren Bob Moore, hvis meditationer indgår som en fast del af undervisningen på Vedfelt
 Instituttet.</p>
         </Spalte>

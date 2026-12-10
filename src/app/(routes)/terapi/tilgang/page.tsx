@@ -18,7 +18,7 @@ export default function Tilgang() {
         id="tilgang"
         label="Tilgang"
         intro="Jeg tilbyder psykoterapi, der favner både akutte udfordringer og tidlige traumer og prægninger, som
-kan trække tråde ind i nutiden."
+ trækker tråde ind i nutiden."
         billeder={[
           { src: "/assets/images/Lundingsgade-10.webp", alt: "Terapirummet med to lænestole, whiteboard og malerier", width: 800, height: 600 },
           { src: "/assets/images/Lundingsgade-10-4.webp", alt: "Terapirummet med kurvestol, træbord og lampe", width: 800, height: 600 },

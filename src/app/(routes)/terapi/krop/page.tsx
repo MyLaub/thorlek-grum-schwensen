@@ -92,7 +92,7 @@ følelserne mærkes og bearbejdes kropsligt, at det bliver muligt at slippe det,
 liv i det hele taget. Med en bedre kontakt til det, der rører sig i dig, vil du begynde at opleve krop og
 psyke som uadskillelige.</p>
           <p>For nogle er det helt naturligt at mærke ind i kroppen, og for andre vil det være mere uvant i starten. Vi
-starter, hvor du er</p>
+starter, hvor du er.</p>
         </Spalte>
       </StabletSektion>
     </>

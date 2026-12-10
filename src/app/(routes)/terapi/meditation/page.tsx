@@ -36,7 +36,7 @@ kan bruge i hverdagen uanset erfaring.</p>
 abonnement, hvis du har lyst til at meditere ved siden af terapien. Appen tilbyder et bredt udvalg af
 guidede meditationer, foredrag og samtaler om meditation og åndelig søgen.
           </p>
-          <p>Jeg bruger selv den buddhistiske meditationsteknikvipassana og anbefaler følgende retræter*, hvis du
+          <p>Jeg bruger selv den buddhistiske meditationsteknik vipassana og anbefaler følgende retræter*, hvis du
 vil lære den under optimale betingelser:</p>
         </Spalte>
 
