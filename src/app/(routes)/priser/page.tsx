@@ -16,12 +16,12 @@ export default function Priser() {
           {/* prisliste */}
           <ul className="max-w-xs space-y-3">
             <li className="flex justify-between gap-6">
-              <span>Terapi i klinikken, 1 time</span>
-              <span>550 kr.</span>
+              <span>Terapi i klinikken og online, 1 time</span>
+              <span>600 kr.</span>
             </li>
             <li className="flex justify-between gap-6">
-              <span>Online terapi, 1 time</span>
-              <span>550 kr.</span>
+              <span>Reduceret pris for studerende, ledige, pensionister og personer med lægehenvisning til psykolog, 1 time</span>
+              <span>450 kr.</span>
             </li>
           </ul>
 
@@ -30,7 +30,7 @@ export default function Priser() {
             terapeuter. Det er med til at sikre dig et kvalificeret forløb.
           </p>
           <p>Du er altid velkommen til at kontakte mig vedrørende en gratis forsamtale over telefonen, hvor vi kan finde ud af, om det er noget for dig.</p>
-          <p>Jeg giver 20% rabat ved forudbetaling af 10 sessioner. Pris 4.400 kr.</p>
+          <p>Jeg giver 20% rabat ved forudbetaling af 10 sessioner. Pris 4.800 kr.</p>
 
           {/* betaling og afbud som underpunkter */}
           <div className="space-y-8 pt-6">
