@@ -16,11 +16,11 @@ export default function Priser() {
           {/* prisliste */}
           <ul className="max-w-md space-y-3">
             <li className="flex justify-between gap-6">
-              <span>Terapi i klinikken og online, 70 minutter</span>
+              <span>Terapi i klinikken og online à 70 min</span>
               <span>600 kr.</span>
             </li>
             <li className="flex justify-between gap-6">
-              <span>Terapi til reduceret pris*, 70 minutter</span>
+              <span>Terapi til reduceret pris* à 70 min</span>
               <span>450 kr.</span>
             </li>
           </ul>
@@ -28,7 +28,7 @@ export default function Priser() {
           
             <p className="text-sm italic md:text-base">*Gælder for studerende, ledige og pensionister. Hører du ikke til en af grupperne, men har svært ved at betale, er du velkommen til at kontakte mig og høre om muligheden for en reduceret pris.
           </p>
-          <p>Sessionerne varer 70 minutter, så der er god tid til at gå i dybden.</p>
+          <p>Sessionerne er længere end normalt, så der er god tid til at gå i dybden.</p>
           <p>
             Jeg tilbyder lavere priser, da jeg er på fjerde og sidste år af psykoterapeutuddannelsen. Jeg har dog arbejdet med klienter siden 2025. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos erfarne
             terapeuter. Det er med til at sikre dig et kvalificeret forløb.
