@@ -28,7 +28,7 @@ export default function Priser() {
           
             <p className="text-sm italic md:text-base">*Gælder for studerende, ledige og pensionister. Hører du ikke til en af grupperne, men har svært ved at betale, er du velkommen til at kontakte mig og høre om muligheden for en reduceret pris.
           </p>
-          <p>Sessionerne er længere end normalt, så der er god tid til at gå i dybden.</p>
+          <p>Sessionerne varer 70 minutter, så der er god tid til at gå i dybden.</p>
           <p>
             Jeg tilbyder lavere priser, da jeg er på fjerde og sidste år af psykoterapeutuddannelsen. Jeg har dog arbejdet med klienter siden 2025. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos erfarne
             terapeuter. Det er med til at sikre dig et kvalificeret forløb.
