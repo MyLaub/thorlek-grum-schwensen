@@ -63,7 +63,7 @@ psykoterapeutisk praksis, drømme og meditation.</p>
 analytiker og var medstifter af C.G. Jung Instituttet i København. Den jungianske dybdepsykologi er derfor helt central i den integrative psykoterapi på Vedfelt Instituttet.</p>
         </Spalte>
         <Spalte>
-          <p>Han er kendt for sit omfattende
+          <p>Ole er desuden er kendt for sit omfattende
 forfatterskabom bevidsthed, drømme og ubevidst intelligens, herunder det internationalt anerkendte
 værk “Drømmenes dimensioner”.
           Både Ole og Lene var gennem mange år elever af meditationslæreren Bob Moore, hvis meditationer indgår som en fast del af undervisningen på Vedfelt
