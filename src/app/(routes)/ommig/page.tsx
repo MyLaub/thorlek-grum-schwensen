@@ -65,8 +65,8 @@ analytiker og var medstifter af C.G. Jung Instituttet i København. Den jungians
         <Spalte>
           <p>Ole er desuden kendt for sit omfattende
 forfatterskabom bevidsthed, drømme og ubevidst intelligens, herunder det internationalt anerkendte
-værk “Drømmenes dimensioner”.
-          Både Ole og Lene var gennem mange år elever af meditationslæreren Bob Moore, hvis meditationer indgår som en fast del af undervisningen på Vedfelt
+værk “Drømmenes dimensioner”.</p>
+          <p>Både Ole og Lene var gennem mange år elever af meditationslæreren Bob Moore, hvis meditationer indgår som en fast del af undervisningen på Vedfelt
 Instituttet.</p>
         </Spalte>
       </StabletSektion>
