@@ -14,7 +14,7 @@ export default function Priser() {
       <StabletSektion id="priser" label="Priser" billeder={[{ src: "/assets/images/priser-soerne.webp", alt: "Søerne i København", width: 600, height: 800 }]}>
         <BredSpalte>
           {/* prisliste */}
-          <ul className="max-w-md space-y-3">
+          <ul className="max-w-xs space-y-3">
             <li className="flex justify-between gap-6">
               <span>Terapi i klinikken og online à 70 min</span>
               <span>600 kr.</span>
