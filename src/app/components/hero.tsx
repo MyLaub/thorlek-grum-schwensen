@@ -24,7 +24,7 @@ export default function Hero() {
         </div>
 
         <BredSpalte>
-          <p>I min praksis møder jeg alle mennesker med åbenhed, respekt og fordomsfrihed, uanset baggrund, fortid og livssituation. Jeg fokuserer på at styrke dine kvaliteter og potentialer og på at fremme en dybdegående og vedvarende heling.</p>
+          <p>I min praksis møder jeg alle mennesker med åbenhed, respekt og fordomsfrihed, uanset baggrund, fortid og livssituation. Jeg fokuserer på at styrke dine kvaliteter og potentialer og på at fremme en dyb og vedvarende heling.</p>
         </BredSpalte>
 
         <BredSpalte>
