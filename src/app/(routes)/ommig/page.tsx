@@ -60,7 +60,7 @@ drømmearbejde.
 grundlæggere, Ole og Lene Vedfelt. Her modtog jeg mesterlærebaseret undervisning i
 psykoterapeutisk praksis, drømme og meditation.</p>
           <p> Ole Vedfelt har en baggrund som jungiansk
-analytiker og var medstifter af C.G. Jung Instituttet i København.</p>
+analytiker og var medstifter af C.G. Jung Instituttet i København. Den jungianske dybdepsykologi er derfor helt central i den integrative psykoterapi på Vedfelt Instituttet.</p>
         </Spalte>
         <Spalte>
           <p>Han er kendt for sit omfattende
