@@ -16,11 +16,11 @@ export default function Priser() {
           {/* prisliste */}
           <ul className="max-w-md space-y-3">
             <li className="flex justify-between gap-6">
-              <span>Terapi i klinikken og online, 70 minutter</span>
+              <span>Terapi i klinikken og online à 70 min</span>
               <span>600 kr.</span>
             </li>
             <li className="flex justify-between gap-6">
-              <span>Terapi til reduceret pris*, 70 minutter</span>
+              <span>Terapi til reduceret pris* à 70 min</span>
               <span>450 kr.</span>
             </li>
           </ul>
