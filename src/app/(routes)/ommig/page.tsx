@@ -34,7 +34,7 @@ den private og den offentlige sektor samt fra NGO-arbejde i Danmark og udlandet.
             Meditation har længe haft en central plads i mit liv, og jeg har siden 2016 deltaget i mange længere
 meditationsretræter i stilhed og fordybelse.
           </p>
-          <p>I den periode har jeg også boet et sammenhængende år på en yoga og meditationsskole, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
+          <p>I den periode har jeg også boet et år i en ashram, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
 tillader. Under opholdet deltog jeg blandt andet i et 3 måneders retræte, hvor jeg tilbragte 1 måned i stilhed.  </p>
         </Spalte>
       </StabletSektion>
