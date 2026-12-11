@@ -35,7 +35,7 @@ den private og den offentlige sektor samt fra NGO-arbejde i Danmark og udlandet.
 meditationsretræter i stilhed og fordybelse.
           </p>
           <p>I den periode har jeg også boet et sammenhængende år på en yoga og meditationsskole, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
-tillader. Under opholdet deltog jeg blandt andet i et 3 måneders retræte, hvor jeg tilbragte 33 dage i træk i stilhed.  </p>
+tillader. Under opholdet deltog jeg blandt andet i et 3 måneders retræte, hvor jeg tilbragte 1 måned i stilhed.  </p>
         </Spalte>
       </StabletSektion>
    
