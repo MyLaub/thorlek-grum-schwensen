@@ -32,7 +32,7 @@ export default function Priser() {
             Jeg tilbyder lavere priser, da jeg er på fjerde og sidste år af psykoterapeutuddannelsen. Jeg har dog arbejdet med klienter siden 2025. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos erfarne
             terapeuter. Det er med til at sikre dig et kvalificeret forløb.
             </p>
-          <p>Jeg giver 20 procent rabat ved forudbetaling af 10 sessioner til standardpris. Pris 4.400 kr.</p>
+          <p>Jeg giver 20 % rabat ved forudbetaling af 10 sessioner til standardpris. Pris 4.400 kr.</p>
           <p>Du er altid velkommen til at kontakte mig om en gratis forsamtale over telefonen, hvor vi kan finde ud af, om det er noget for dig.</p>
 
           {/* betaling og afbud som underpunkter */}
