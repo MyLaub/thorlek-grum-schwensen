@@ -52,7 +52,7 @@ vil lære den under optimale betingelser:</p>
               <a href="https://www.dhamma.org/da/index" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-50">
                S.N. Goenka
               </a>{" "}
-              (Udbydes verden over)
+              (Sydsverige og verden over)
             </li>
             <li>
               <a href="https://www.suanmokkh-idh.org" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-50">
