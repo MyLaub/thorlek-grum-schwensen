@@ -16,12 +16,12 @@ export default function Priser() {
           {/* prisliste */}
           <ul className="max-w-sm space-y-3">
             <li className="flex justify-between gap-6">
-              <span>Terapi i klinikken eller online à 70 min.</span>
-              <span>600 kr.</span>
+              <span>Terapi i klinikken eller online à 60 min.</span>
+              <span>550 kr.</span>
             </li>
             <li className="flex justify-between gap-6">
-              <span>Terapi til reduceret pris* à 70 min.</span>
-              <span>450 kr.</span>
+              <span>Terapi til reduceret pris* à 60 min.</span>
+              <span>400 kr.</span>
             </li>
           </ul>
 
@@ -32,7 +32,7 @@ export default function Priser() {
             Jeg tilbyder lavere priser, da jeg er på fjerde og sidste år af psykoterapeutuddannelsen. Jeg har dog arbejdet med klienter siden 2025. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos erfarne
             terapeuter. Det er med til at sikre dig et kvalificeret forløb.
             </p>
-          <p>Jeg giver 20 procent rabat ved forudbetaling af 10 sessioner til standardpris. Pris 4.800 kr.</p>
+          <p>Jeg giver 20 procent rabat ved forudbetaling af 10 sessioner til standardpris. Pris 4.400 kr.</p>
           <p>Du er altid velkommen til at kontakte mig om en gratis forsamtale over telefonen, hvor vi kan finde ud af, om det er noget for dig.</p>
 
           {/* betaling og afbud som underpunkter */}
