@@ -20,11 +20,10 @@ export default function Hero() {
       <div className="grid grid-cols-1 gap-y-8 md:col-span-2 md:col-start-1 md:row-start-2 md:grid-cols-2 md:gap-x-10 md:gap-y-10 md:self-start">
         {/* fremhævet, 1 spalte */}
         <div className="text-lg leading-relaxed md:col-span-2">
-          <p></p>
+          <p>I min praksis møder jeg alle mennesker med åbenhed, respekt og fordomsfrihed, uanset baggrund, fortid og livssituation. Jeg fokuserer på at styrke dine kvaliteter og potentialer og på at fremme en dyb og vedvarende heling.</p>
         </div>
 
         <BredSpalte>
-          <p>I min praksis møder jeg alle mennesker med åbenhed, respekt og fordomsfrihed, uanset baggrund, fortid og livssituation. Jeg fokuserer på at styrke dine kvaliteter og potentialer og på at fremme en dyb og vedvarende heling.</p>
         </BredSpalte>
 
         <BredSpalte>
