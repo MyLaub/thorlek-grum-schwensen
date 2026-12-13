@@ -24,7 +24,7 @@ export default function Hero() {
         </div>
 
         <BredSpalte>
-          <p>Du kan blandt andet få støtte til at arbejde med:</p>
+          <p>Du kan blandt andet få hjælp til at arbejde med:</p>
           <ul className="list-['-_'] space-y-2 pl-3 md:grid md:grid-flow-col md:grid-cols-2 md:grid-rows-[repeat(5,auto)] md:gap-x-10 md:gap-y-2 md:space-y-0">
             <li>Angst, depression og stress</li>
             <li>Bekymringer og tankemylder</li>
