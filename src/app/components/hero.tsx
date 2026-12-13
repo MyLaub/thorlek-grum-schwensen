@@ -20,7 +20,7 @@ export default function Hero() {
       <div className="grid grid-cols-1 gap-y-8 md:col-span-2 md:col-start-1 md:row-start-2 md:grid-cols-2 md:gap-x-10 md:gap-y-10 md:self-start">
         {/* fremhævet, 1 spalte */}
         <div className="text-lg leading-relaxed md:col-span-2">
-          <p>Til dig der søger støtte til forandring og livets svære overgange.</p>
+          <p>Der kan være mange grunde til at begynde i terapi. Det kan være, at du står i en akut krise eller er plaget af en svær oplevelse, som går mange år tilbage. Måske er du et godt sted og har mod på at dykke dybere og blive klogere på dig selv. Uanset årsagen kan psykoterapi være en værdifuld støtte i livet.</p>
         </div>
 
         <BredSpalte>
