@@ -17,7 +17,7 @@ export default function Tilgang() {
       <StabletSektion
         id="tilgang"
         label="Tilgang"
-        intro="Jeg tilbyder psykoterapi, der favner både akutte udfordringer og tidlige traumer og prægninger, som
+        intro="Jeg tilbyder integrativ psykoterapi, der favner både akutte udfordringer og tidlige traumer og prægninger, som
  trækker tråde ind i nutiden."
         billeder={[
           { src: "/assets/images/Lundingsgade-10.webp", alt: "Terapirummet med to lænestole, whiteboard og malerier", width: 800, height: 600 },
@@ -26,9 +26,7 @@ export default function Tilgang() {
       >
         <Spalte>
      
-          <p>Metoden er integrativ, hvilket betyder, at den trækker på flere terapeutiske retninger, herunder den
-dybdepsykologiske tilgang fra jungiansk psykoterapi og den helhedsorienterede her og nu-tilgang fra
-gestaltterapi.</p>
+          <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi.</p>
 <p>Jeg er særligt trænet i at arbejde med sammenhængen mellem krop, bevidsthed,
 meditation, drømme og følelsesliv.</p>
 <p>Målet med terapien er en vedvarende heling og indre udvikling, og der arbejdes derfor med de
