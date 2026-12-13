@@ -36,11 +36,12 @@ kan bruge i hverdagen uanset erfaring.</p>
 abonnement, hvis du har lyst til at meditere ved siden af terapien. Appen tilbyder et bredt udvalg af
 guidede meditationer, foredrag og samtaler om meditation og åndelig søgen.
           </p>
-          <p>Jeg bruger selv den buddhistiske meditationsteknik vipassana og anbefaler følgende retræter*, hvis du
-vil lære den under optimale betingelser:</p>
+          <p>Jeg bruger selv den buddhistiske meditationsteknik vipassana, som betyder "indsigtsmediation" eller "at se tingene som de virkelig er".</p>
         </Spalte>
 
         <Spalte>
+          <p>Jeg anbefaler følgende retræter*, hvis du
+vil lære den under optimale betingelser:</p>
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>
               <a href="https://indsigtsmeditation.dk" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-50">
