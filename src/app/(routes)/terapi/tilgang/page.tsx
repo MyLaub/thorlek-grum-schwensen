@@ -34,7 +34,7 @@ dybereliggende årsager til det, der føles svært, frem for blot at symptombeha
         </Spalte>
 
         <Spalte>
-          <p>I praksis betyder det, at terapien kan inddrage:</p>
+          <p>I praksis betyder det, at den terapeutiske samtale kan inddrage:</p>
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>Oplevelsesorienteret drømmearbejde</li>
             <li>Kropssansninger</li>
