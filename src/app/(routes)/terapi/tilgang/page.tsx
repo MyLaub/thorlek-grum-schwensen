@@ -25,11 +25,9 @@ export default function Tilgang() {
         ]}
       >
         <Spalte>
-     
+     <p>Jeg er særligt trænet i at arbejde terapeutisk med sammenhængen mellem krop, bevidsthed, drømme og følelsesliv.</p>
           <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi.</p>
             <p>Terapien arbejder både med det, du oplever her og nu, og med de ubevidste mønstre, der ligger bag.</p>
-<p>Jeg er særligt trænet i at arbejde med sammenhængen mellem krop, bevidsthed,
-meditation, drømme og følelsesliv.</p>
 <p>Målet med terapien er en vedvarende heling og indre udvikling, og der arbejdes derfor med de
 dybereliggende årsager til det, der føles svært, frem for blot at symptombehandle.</p>
         </Spalte>
