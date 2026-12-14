@@ -36,7 +36,7 @@ kan bruge i hverdagen uanset erfaring.</p>
 abonnement, hvis du har lyst til at meditere ved siden af terapien. Appen tilbyder et bredt udvalg af
 guidede meditationer, foredrag og samtaler om meditation og åndelig søgen.
           </p>
-          <p>Jeg bruger selv den buddhistiske meditationsteknik vipassana, som betyder "indsigtsmediation" eller "at se tingene som de virkelig er".</p>
+          <p>Jeg bruger selv den buddhistiske meditationsteknik vipassana, som betyder "indsigt" eller "at se tingene som de virkelig er".</p>
         </Spalte>
 
         <Spalte>
