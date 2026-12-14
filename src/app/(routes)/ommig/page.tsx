@@ -50,7 +50,7 @@ tillader. Under opholdet deltog jeg blandt andet i et 3 måneders retræte, hvor
       <a href="https://vedfelt.dk/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-50">
         Vedfelt Instituttet
       </a>
-      . Tilgangen er ressourceorienteret og bygger på jungiansk psykoterapi, gestaltterapi og kropspsykoterapi, med særligt fokus på det ubevidste og
+      . Tilgangen er ressourceorienteret og bygger primært på jungiansk psykoterapi, gestaltterapi og kropspsykoterapi, med særligt fokus på det ubevidste og
 drømmearbejde.
     </>
   }
