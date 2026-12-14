@@ -29,10 +29,10 @@ export default function Tilgang() {
             <p>I terapien undersøger vi det, du oplever her og nu, og de ubevidste dynamikker, der præger dit liv.</p>
 <p>Målet er at fremme en vedvarende indre heling og udvikling, og der arbejdes derfor med de
 dybereliggende årsager til det, der føles svært, frem for blot at symptombehandle.</p>
+ <p>I praksis betyder det, at den terapeutiske samtale kan inddrage:</p>
         </Spalte>
 
         <Spalte>
-          <p>I praksis betyder det, at den terapeutiske samtale kan inddrage:</p>
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>Oplevelsesorienteret drømmearbejde</li>
             <li>Kropssansninger</li>
