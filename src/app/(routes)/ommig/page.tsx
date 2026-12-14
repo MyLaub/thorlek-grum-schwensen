@@ -15,7 +15,7 @@ export default function OmMig() {
       <StabletSektion
         id="baggrund"
         label="Baggrund"
-        intro="Jeg er på sidste år af Vedfelt Instituttets fireårige psykoterapeutuddannelse og har arbejdet med
+        intro="Jeg er født i 1995 og går på sidste år af Vedfelt Instituttets fireårige psykoterapeutuddannelse. Jeg har arbejdet med
 klienter siden 2025, både i egen praksis og som fast terapeut i en frivillig organisation, der hjælper mennesker i svære livssituationer."
         billeder={[{ src: "/assets/images/thorlek.webp", alt: "Portræt af Thorlek Grum-Schwensen" }]}
       >
@@ -31,7 +31,7 @@ den private og den offentlige sektor samt fra NGO-arbejde i Danmark og udlandet.
         </Spalte>
         <Spalte>
           <p>
-            Meditation har længe haft en central plads i mit liv, og jeg har siden 2016 deltaget i mange længere
+            Meditation har længe haft en vigtig plads i mit liv, og jeg har siden 2016 deltaget i mange længere
 meditationsretræter i stilhed og fordybelse.
           </p>
           <p>I den periode har jeg også boet et år i en ashram, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
