@@ -25,14 +25,16 @@ export default function Tilgang() {
         ]}
       >
         <Spalte>
+          <p>Terapien er et fortroligt og trygt rum, hvor du kan dele dine oplevelser, tanker, følelser og alt det, der fylder hos dig.</p>
      <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi.</p>
-            <p>I terapien undersøger vi det, du oplever her og nu, og de ubevidste dynamikker, der præger dit liv.</p>
+            <p>Vi undersøger det, du oplever her og nu, og de ubevidste dynamikker, der præger dit liv.</p>
 <p>Målet er at fremme en vedvarende indre heling og udvikling, og der arbejdes derfor med de
 dybereliggende årsager til det, der føles svært, frem for blot at symptombehandle.</p>
- <p>I praksis betyder det, at den terapeutiske samtale kan inddrage:</p>
+ 
         </Spalte>
 
         <Spalte>
+          <p>I praksis betyder det, at den terapeutiske samtale kan inddrage:</p>
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>Oplevelsesorienteret drømmearbejde</li>
             <li>Kropssansninger</li>
