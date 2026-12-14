@@ -36,6 +36,8 @@ meditationsretræter i stilhed og fordybelse.
           </p>
           <p>I den periode har jeg også boet et år i en ashram, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
 tillader. Under opholdet deltog jeg blandt andet i et 3 måneders retræte, hvor jeg tilbragte 1 måned i stilhed.  </p>
+          <p>Min erfaring med meditation har været en naturlig vej ind i arbejdet som terapeut, og de to dele beriger fortsat hinanden.</p>
+
         </Spalte>
       </StabletSektion>
    
