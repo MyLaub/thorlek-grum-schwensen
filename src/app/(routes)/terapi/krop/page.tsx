@@ -79,8 +79,8 @@ export default function Krop() {
      billeder={[{ src: "/assets/images/krop.webp", alt: "Middelalderlig illustration af et menneske med udstrakte arme i midten af kosmos", width: 960, height: 1416 }]}
      >
         <Spalte>
-          <p>Det er min erfaring, at hvis tingene kun adresseres fra hovedet, får vi ikke altid hele historien med og risikerer kun at opnå en intellektuel tolkning af det, der bevæger sig i os.</p>
           <p>Jeg arbejder ud fra en oplevelsesorienteret tilgang til kroppen, hvor følelserne kan få lov at udfolde sig i det omfang, der er brug for.</p>
+          <p>Det er min erfaring, at hvis tingene kun adresseres fra hovedet, får vi ikke altid hele historien med og risikerer kun at opnå en intellektuel tolkning af det, der bevæger sig i os.</p>
           <p>Svære oplevelser, angst, stress og depression sætter ofte et stærkt aftryk i kroppen. Har psyken det dårligt, mærker kroppen det som regel også, og omvendt.</p>
           <p>Derfor er det sjældent nok kun at tale om det svære. Det kan føles, som om du ikke kommer videre, selvom du bliver ved med at arbejde med det, der plager dig.</p>
         </Spalte>
