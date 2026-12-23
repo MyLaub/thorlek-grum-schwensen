@@ -75,8 +75,7 @@ export default function Krop() {
       <StabletSektion
         id="krop"
         label="Kropsorienteret psykoterapi"
-        intro="Kropsorienteret psykoterapi kombinerer samtalen med de kropsfornemmelser, som opstår undervejs. 
-        Ved at gøre kroppen til en aktiv del af terapien kan følelser og svære oplevelser få plads og begynde at løsne deres greb."
+        intro="Kropsorienteret psykoterapi kombinerer samtalen med de kropsfornemmelser, som opstår undervejs. Ved at gøre kroppen til en aktiv del af terapien kan følelser og svære oplevelser få plads og begynde at løsne deres greb."
      billeder={[{ src: "/assets/images/krop.webp", alt: "Middelalderlig illustration af et menneske med udstrakte arme i midten af kosmos", width: 960, height: 1416 }]}
      >
         <Spalte>
