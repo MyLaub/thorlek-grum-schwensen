@@ -75,15 +75,18 @@ export default function Krop() {
       <StabletSektion
         id="krop"
         label="Kropsorienteret psykoterapi"
-        intro="Kropsorienteret psykoterapi kombinerer samtalen med de kropsfornemmelser, som opstår undervejs. Ved at gøre kroppen til en aktiv del af terapien kan følelser og svære oplevelser få plads og begynde at løsne deres greb."
+        intro="I kropsorienteret psykoterapi bliver kroppen en aktiv del af terapien. Det skal dog ikke forveksles med kropsterapi, men handler om at inddrage de oplevelser og sansninger, som opstår i kroppen undervejs i samtalen, og give plads til, hvordan kroppen har det her og nu."
      billeder={[{ src: "/assets/images/krop.webp", alt: "Middelalderlig illustration af et menneske med udstrakte arme i midten af kosmos", width: 960, height: 1416 }]}
      >
         <Spalte>
+          <p>Jeg arbejder ud fra en oplevelsesorienteret tilgang til kroppen, hvor følelserne kan få lov at udfolde sig i det omfang, der er brug for.</p>
           <p>Det er min erfaring, at hvis tingene kun adresseres fra hovedet, får vi ikke altid hele historien med og risikerer kun at opnå en intellektuel tolkning af det, der bevæger sig i os.</p>
+          <p>Svære oplevelser, angst, stress og depression sætter ofte et stærkt aftryk i kroppen. Har psyken det dårligt, mærker kroppen det som regel også, og omvendt.</p>
           <p>Derfor er det sjældent nok kun at tale om det svære. Det kan føles, som om du ikke kommer videre, selvom du bliver ved med at arbejde med det, der plager dig.</p>
-          <p>Jeg arbejder ud fra en oplevelsesorienteret tilgang til kroppen, hvor vi undersøger, hvordan det føles her og nu at tale om det, du kommer med. Når vi mærker efter, hvor i kroppen en følelse sidder, og hvordan den opleves, uden at dømme den, får du lov til at have det præcis, som du har det, og ikke som sindet synes, du burde have det. Det kan være dybt forløsende, især hvis du længe har følt dig fastlåst.</p>
+        </Spalte>
 
         <Spalte>
+          <p>Det er ofte først, når følelserne også mærkes og bearbejdes kropsligt, at det bliver muligt at slippe det, du har siddet fast i.</p>
           <p>Målet med at inddrage kroppen er, at du bliver bedre til at mærke dig selv, både i dine relationer og i dit
 liv i det hele taget. Med en bedre kontakt til det, der rører sig i dig, vil du begynde at opleve krop og
 psyke som uadskillelige.</p>
