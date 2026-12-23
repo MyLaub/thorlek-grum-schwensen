@@ -19,7 +19,7 @@ export default function OmMig() {
         billeder={[{ src: "/assets/images/thorlek.webp", alt: "Portræt af Thorlek Grum-Schwensen" }]}
       >
         <Spalte>
-          <p>Jeg er født i 1995 og går på sidste år af Vedfelt Instituttets fireårige psykoterapeut uddannelse. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos
+          <p>Jeg er født i 1995 og går på sidste år af Vedfelt Instituttets fireårige psykoterapeutuddannelse. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos
 erfarne terapeuter. Derudover har jeg gennem mange år gået i egenterapi, hvor drømmearbejde har
 været en central del. Begge dele er med til at sikre dig et kvalificeret forløb.
           </p>
@@ -32,7 +32,7 @@ den private og den offentlige sektor samt fra NGO-arbejde i Danmark og udlandet.
 meditationsretræter i stilhed og fordybelse.
           </p>
           <p>I den periode har jeg også boet et år i en ashram, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
-tillader. Under opholdet deltog jeg blandt andet i en 3 måneders retræte, hvor jeg tilbragte 1 måned i stilhed.  </p>
+tillader. Under opholdet deltog jeg blandt andet i en retræte på tre måneder, hvor jeg tilbragte ena måned i stilhed.  </p>
           <p>Min erfaring med meditation har været en naturlig vej ind i arbejdet som terapeut, og de to dele beriger fortsat hinanden.</p>
 
         </Spalte>
