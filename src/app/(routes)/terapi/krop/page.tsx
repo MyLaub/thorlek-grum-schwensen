@@ -79,7 +79,7 @@ export default function Krop() {
      billeder={[{ src: "/assets/images/krop.webp", alt: "Middelalderlig illustration af et menneske med udstrakte arme i midten af kosmos", width: 960, height: 1416 }]}
      >
         <Spalte>
-          <p>Jeg arbejder ud fra en oplevelsesorienteret tilgang til kroppen, hvor vi undersøger, hvordan det føles her og nu at tale om det, du kommer med. </p>
+          <p>Jeg arbejder ud fra en oplevelsesorienteret tilgang til kroppen, hvor vi undersøger, hvordan det føles her og nu at arbejde med det, du kommer med. </p>
           <p>Det er min erfaring, at hvis tingene kun adresseres fra hovedet, får vi ikke altid hele historien med og risikerer kun at opnå en intellektuel tolkning af det, der bevæger sig i os.</p>
           <p>Derfor er det sjældent nok kun at tale om det svære. Det kan føles, som om du ikke kommer videre, selvom du bliver ved med at arbejde med det, der plager dig.</p>
         </Spalte>
