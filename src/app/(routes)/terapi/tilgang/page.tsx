@@ -27,7 +27,7 @@ export default function Tilgang() {
         <Spalte>
           <p>Terapien er et fortroligt og trygt rum, hvor du kan dele dine oplevelser, tanker, følelser og alt det, der fylder hos dig.</p>
      <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi. </p>
-      <p>Det giver mulighed for en helhedsorienteret terapi, hvor der også er plads til at undersøge det, du oplever her og nu, når vi taler om tingene, og de ubevidste dynamikker, der præger dit liv.</p>
+      <p>Det giver en helhedsorienteret terapi, hvor der også er plads til at undersøge det, du oplever her og nu, når vi taler om tingene, og de ubevidste dynamikker, der præger dit liv.</p>
  
         </Spalte>
 
