@@ -35,7 +35,7 @@ export default function Tilgang() {
           <p>I praksis betyder det, at den terapeutiske samtale kan inddrage:</p>
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>Oplevelsesorienteret drømmearbejde</li>
-            <li>Kropssansninger</li>
+            <li>Kropsfornemmelser</li>
             <li>Meditativt arbejde med indre billeder</li>
             <li>Spontan tegning</li>
           </ul>
