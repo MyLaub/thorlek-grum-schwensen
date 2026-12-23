@@ -70,7 +70,7 @@ export default function Droemmearbejde() {
         <Spalte>
           <p>At inddrage dine drømme i psykoterapi er en effektiv metode til at arbejde med information fra dit ubevidste. 
             Drømmene kan åbne for nye perspektiver og udviklingsmuligheder og give en dybere forståelse af dig selv og din livshistorie.</p>
-          <p>De åbner døre, som samtalen alene ville have svært ved at åbne. 
+          <p>De åbner døre, som samtalen alene kan have svært ved at åbne. 
             Jeg arbejder primært ud fra en oplevelsesorienteret tilgang med udgangspunkt i de associationer og følelser, drømmene vækker i dig.</p>
         </Spalte>
 
