@@ -16,9 +16,7 @@ export default function Meditation() {
       <StabletSektion
         id="meditation"
         label="Meditation"
-        intro="Det er bestemt ikke en forudsætning for at gå i terapi, at du mediterer, men det kan være et nyttigt
-supplement til terapien, særligt til at integrere og arbejde videre med det, du får kontakt med i
-sessionerne."
+        intro="Meditation kan være et nyttigt supplement til terapien og kan bl.a. bruges til at integrere og arbejde videre med det, der åbner sig i sessionerne. I virkeligheden er det dog meget mere end et terapeutisk redskab. Nedenfor finder du inspiration og anbefalinger, hvis du søger vejledning i meditation."
      billeder={[{ src: "/assets/images/meditation.webp", alt: "Maleri af en mediterende figur foran et træ omgivet af blomster", width: 960, height: 1289 }]}
      >
         <Spalte>
