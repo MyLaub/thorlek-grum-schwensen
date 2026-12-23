@@ -19,8 +19,7 @@ export default function OmMig() {
         billeder={[{ src: "/assets/images/thorlek.webp", alt: "Portræt af Thorlek Grum-Schwensen" }]}
       >
         <Spalte>
-          <p>
-            Jeg er født i 1995 og går på fjerde og sidste år psykoterapeut uddannelsn på Vedfelt Instituttet. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos
+          <p>Jeg er født i 1995 og går på sidste år af Vedfelt Instituttets fireårige psykoterapeut uddannelse. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos
 erfarne terapeuter. Derudover har jeg gennem mange år gået i egenterapi, hvor drømmearbejde har
 været en central del. Begge dele er med til at sikre dig et kvalificeret forløb.
           </p>
