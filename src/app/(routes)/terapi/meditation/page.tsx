@@ -23,7 +23,7 @@ sessionerne."
      >
         <Spalte>
           <p>I virkeligheden er meditation dog meget mere end et terapeutisk redskab.</p>
-          <p>Hvis du er interesseret, instruerer jeg gerne i simple meditations- og afspændingsteknikker, som du
+          <p>Hvis du er interesseret, instruerer jeg gerne i simple meditations-, åndedræts- og afspændingsteknikker, som du
 kan bruge i hverdagen uanset erfaring.</p>
 
           {/* obs der er her indsat et link til waking up, midt i <p>. alle links åbner automatisk i ny fane/vindue */}
