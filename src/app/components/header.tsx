@@ -33,13 +33,13 @@ export default function Header() {
                 <Link href="/terapi/droemmearbejde" className="hover:underline hover:underline-offset-4">
                   Drømmearbejde
                 </Link>
-              </li>
+              {/* </li>
               <li>
                 <Link href="/terapi/krop" className="hover:underline hover:underline-offset-4">
                   Krop
                 </Link>
               </li>
-              <li>
+              <li> */}
                 <Link href="/terapi/meditation" className="hover:underline hover:underline-offset-4">
                   Meditation
                 </Link>
