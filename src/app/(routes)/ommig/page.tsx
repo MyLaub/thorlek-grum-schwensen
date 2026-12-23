@@ -15,13 +15,13 @@ export default function OmMig() {
       <StabletSektion
         id="baggrund"
         label="Baggrund"
-        intro="Jeg er født i 1995 og går på sidste år af Vedfelt Instituttets fireårige psykoterapeutuddannelse. Jeg har arbejdet med
+        intro="Jeg er psykoterapeut under uddannelse fra Vedfelt Instittuttet og har arbejdet med
 klienter siden 2025, både i egen praksis og som fast terapeut i en frivillig organisation, der hjælper mennesker i svære livssituationer."
         billeder={[{ src: "/assets/images/thorlek.webp", alt: "Portræt af Thorlek Grum-Schwensen" }]}
       >
         <Spalte>
           <p>
-            I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos
+            Jeg er født i 1995 og går på fjerde og sidste år psykoterapeut uddannelsn på Vedfelt Instituttet. I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos
 erfarne terapeuter. Derudover har jeg gennem mange år gået i egenterapi, hvor drømmearbejde har
 været en central del. Begge dele er med til at sikre dig et kvalificeret forløb.
           </p>
