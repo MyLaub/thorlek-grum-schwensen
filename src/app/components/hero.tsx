@@ -20,7 +20,7 @@ export default function Hero() {
       <div className="grid grid-cols-1 gap-y-8 md:col-span-2 md:col-start-1 md:row-start-2 md:grid-cols-2 md:gap-x-10 md:gap-y-10 md:self-start">
         {/* fremhævet, 1 spalte */}
         <div className="text-lg leading-relaxed md:col-span-2">
-          <p>I min praksis møder jeg alle mennesker med åbenhed, respekt og fordomsfrihed, uanset baggrund, fortid og livssituation. Jeg fokuserer på at styrke dine indre kvaliteter og potentialer og på at støtte dig gennem livets svære overgange.</p>
+          <p>I min praksis møder jeg alle mennesker med åbenhed, respekt og fordomsfrihed, uanset baggrund, fortid og livssituation. Jeg fokuserer på at styrke dine indre kvaliteter og potentialer og på at støtte dig gennem livets overgange.</p>
         </div>
 
         <BredSpalte>
