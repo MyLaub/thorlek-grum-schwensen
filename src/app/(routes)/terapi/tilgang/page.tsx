@@ -37,9 +37,8 @@ export default function Tilgang() {
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>Oplevelsesorienteret drømmearbejde</li>
             <li>Kropssansninger</li>
-            <li>Indre billeder og symbolarbejde</li>
-            <li>Meditative øvelser</li>
-            <li>Tegneterapi</li>
+            <li>Meditativt arbejde med indre billeder</li>
+            <li>Spontan tegning</li>
           </ul>
           <p>Terapien følger ikke en fast plan, men arbejder åbent og kreativt med det, du kommer med, på en
 måde, der giver mening for dig.</p>
