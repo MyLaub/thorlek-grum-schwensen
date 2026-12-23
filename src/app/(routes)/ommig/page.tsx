@@ -23,7 +23,6 @@ export default function OmMig() {
 erfarne terapeuter. Derudover har jeg gennem mange år gået i egenterapi, hvor drømmearbejde har
 været en central del. Begge dele er med til at sikre dig et kvalificeret forløb.
           </p>
-          <p>Jeg er studiemedlem af Dansk Psykoterapeutforening og arbejder efter deres etiske regler.</p>
           <p>Jeg har desuden en samfundsvidenskabelig baggrund fra Københavns Universitet og erfaring fra både
 den private og den offentlige sektor samt fra NGO-arbejde i Danmark og udlandet.</p>
         </Spalte>
