@@ -12,7 +12,7 @@ export default function Hero() {
           Psykoterapi og drømmearbejde
         </h1>
         <p className="text-base uppercase tracking-wide md:text-lg">
-          Undersøgelse <span aria-hidden="true">·</span> Heling <span aria-hidden="true">·</span> Udvikling
+          Undersøgelse <span aria-hidden="true">·</span> Indsigt <span aria-hidden="true">·</span> Forandring
         </p>
       </div>
 
