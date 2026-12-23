@@ -15,8 +15,7 @@ export default function OmMig() {
       <StabletSektion
         id="baggrund"
         label="Baggrund"
-        intro="Jeg er psykoterapeut under uddannelse fra Vedfelt Instittuttet og har arbejdet med
-klienter siden 2025, både i egen praksis og som fast terapeut i en frivillig organisation, der hjælper mennesker i svære livssituationer."
+        intro="Jeg er psykoterapeut under uddannelse og har arbejdet med klienter siden 2025, både i egen praksis og som fast terapeut i en frivillig organisation, der hjælper mennesker i svære livssituationer."
         billeder={[{ src: "/assets/images/thorlek.webp", alt: "Portræt af Thorlek Grum-Schwensen" }]}
       >
         <Spalte>
