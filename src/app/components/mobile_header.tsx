@@ -46,7 +46,7 @@ export default function MobileMenu() {
               <ul className="mt-3 space-y-3 pl-4">
                 <li><Link href="/terapi/tilgang" onClick={close}>Tilgang</Link></li>
                 <li><Link href="/terapi/droemmearbejde" onClick={close}>Drømmearbejde</Link></li>
-                <li><Link href="/terapi/krop" onClick={close}>Krop</Link></li>
+                {/* <li><Link href="/terapi/krop" onClick={close}>Krop</Link></li> */}
                 <li><Link href="/terapi/meditation" onClick={close}>Meditation</Link></li>
               </ul>
             </li>
