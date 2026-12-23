@@ -64,15 +64,14 @@ export default function Droemmearbejde() {
       <StabletSektion
         id="droemmearbejde"
         label="Drømmearbejde i psykoterapi"
-        intro="Selvom nattens drømme kan være svære at forstå, har mange oplevet en drøm, som har gjort stort
-indtryk på dem. "
+        intro="I terapien kan vi undersøge drømmenes sprog og de oplevelser, de vækker i dig. Selvom drømmene kan være svære at forstå, har mange oplevet en drøm, som har gjort stort indtryk på dem. "
         billeder={[{ src: "/assets/images/droemme.webp", alt: "Maleri af en hvid og en sort svane, der mødes ved en vandret linje", width: 960, height: 966 }]}
       >
         <Spalte>
-          <p>Drømme kan være et af de mest effektive redskaber til at skabe kontakt til det ubevidste og kan åbne
-for nye perspektiver og udviklingsmuligheder og give en dybere forståelse af dig selv og din livshistorie.</p>
-          <p>I terapien undersøger vi sammen drømmenes sprog og arbejder oplevelsesorienteret med de
-associationer og følelser, drømmene vækker i dig.</p>
+          <p>At inddrage dine drømme i psykoterapi er en effektiv metode til at arbejde med information fra dit ubevidste. 
+            Drømmene kan åbne for nye perspektiver og udviklingsmuligheder og give en dybere forståelse af dig selv og din livshistorie.</p>
+          <p>De åbner døre, som samtalen alene ville have svært ved at åbne. 
+            Jeg arbejder primært ud fra en oplevelsesorienteret tilgang med udgangspunkt i de associationer og følelser, drømmene vækker i dig.</p>
         </Spalte>
 
         <Spalte>
