@@ -64,7 +64,7 @@ export default function Droemmearbejde() {
       <StabletSektion
         id="droemmearbejde"
         label="Drømmearbejde i psykoterapi"
-        intro="Selvom nattens drømmene kan være svære at forstå, har mange oplevet en drøm, som har gjort stort indtryk på dem. I terapien kan vi undersøge drømmenes sprog og de oplevelser, de vækker i dig. "
+        intro="Selvom nattens drømme kan være svære at forstå, har mange oplevet en drøm, som har gjort stort indtryk på dem. I terapien kan vi undersøge drømmenes sprog og de oplevelser, de vækker i dig. "
         billeder={[{ src: "/assets/images/droemme.webp", alt: "Maleri af en hvid og en sort svane, der mødes ved en vandret linje", width: 960, height: 966 }]}
       >
         <Spalte>
