@@ -28,8 +28,7 @@ export default function Tilgang() {
           <p>Terapien er et fortroligt og trygt rum, hvor du kan dele dine oplevelser, tanker, følelser og alt det, der fylder hos dig.</p>
      <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi. </p>
       <p>Det giver mulighed for en helhedsorienteret terapi, hvor der også er plads til at undersøge det, du oplever her og nu, når vi taler om tingene, og de ubevidste dynamikker, der præger dit liv.</p>
-<p>Målet er at fremme en vedvarende indre heling og udvikling, og der arbejdes derfor med de
-dybereliggende årsager til det, der føles svært, frem for blot at symptombehandle.</p>
+<p>Målet er en varig forandring og indre udvikling, og der arbejdes derfor med de dybereliggende årsager til det, der føles svært, frem for blot at symptombehandle.</p>
  
         </Spalte>
 
