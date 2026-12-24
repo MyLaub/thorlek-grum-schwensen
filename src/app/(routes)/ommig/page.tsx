@@ -15,7 +15,7 @@ export default function OmMig() {
       <StabletSektion
         id="baggrund"
         label="Baggrund"
-        intro="Jeg er psykoterapeut under uddannelse og har arbejdet med klienter siden 2025, både i egen praksis og som fast terapeut i en frivillig organisation, der hjælper mennesker i svære livssituationer."
+        intro="Jeg er psykoterapeut under uddannelse og har arbejdet med klienter siden 2025, både i egen praksis og som fast terapeut i en frivillig organisation, der hjælper mennesker i svære livssituationer. Det har givet mig erfaring i at arbejde med mennesker med mange forskellige baggrunde og udfordringer."
         billeder={[{ src: "/assets/images/thorlek.webp", alt: "Portræt af Thorlek Grum-Schwensen" }]}
       >
         <Spalte>
@@ -28,10 +28,7 @@ været en central del. Begge dele er med til at sikre dig et kvalificeret forlø
 den private og den offentlige sektor samt fra NGO-arbejde i Danmark og udlandet.</p>
         </Spalte>
         <Spalte>
-          <p>
-            Meditation har længe haft en vigtig plads i mit liv, og jeg har siden 2016 deltaget i mange længere
-meditationsretræter i stilhed og fordybelse.
-          </p>
+          <p>Jeg har været optaget af det indre liv, længe inden jeg begyndte at arbejde som terapeut, og har det seneste årti deltaget i mange længere meditationsretræter i stilhed og fordybelse.</p>
           <p>I den periode har jeg også boet et år i en ashram, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
 tillader. Under opholdet deltog jeg blandt andet i en retræte på tre måneder, hvor jeg tilbragte en måned i stilhed.  </p>
           <p>Min erfaring med meditation har været en naturlig vej ind i arbejdet som terapeut, og de to dele beriger fortsat hinanden.</p>
