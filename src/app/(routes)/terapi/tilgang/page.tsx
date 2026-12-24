@@ -25,7 +25,7 @@ export default function Tilgang() {
         ]}
       >
         <Spalte>
-          <p>Terapien er et fortroligt og trygt rum, hvor du kan dele dine oplevelser, tanker, følelser og alt det, der fylder hos dig.</p>
+          <p>Psykoterapi er et fortroligt og fordomsfrit rum med plads til at dele alt det, der fylder hos dig. Vi kan arbejde med svære tilstande, oplevelser, følelser, tanker og meget andet. Alt er velkomment.</p>
      <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi. </p>
       <p>Det giver plads til en dybdegående proces, der spænder fra din umiddelbare oplevelse her og nu til de ubevidste dynamikker, der præger dit liv.</p>
  
