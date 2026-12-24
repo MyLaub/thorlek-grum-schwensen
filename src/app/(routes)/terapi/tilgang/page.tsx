@@ -27,7 +27,7 @@ export default function Tilgang() {
         <Spalte>
           <p>Terapien er et fortroligt og trygt rum, hvor du kan dele dine oplevelser, tanker, følelser og alt det, der fylder hos dig.</p>
      <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi. </p>
-      <p>Det giver en helhedsorienteret terapi, hvor der også er plads til at undersøge det, du oplever her og nu, når vi taler om tingene, og de ubevidste dynamikker, der præger dit liv.</p>
+      <p>Det giver plads til en dybdegående proces, der spænder fra din umiddelbare oplevelse her og nu til de ubevidste dynamikker, der præger dit liv.</p>
  
         </Spalte>
 
@@ -36,7 +36,7 @@ export default function Tilgang() {
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>Oplevelsesorienteret drømmearbejde</li>
             <li>Kropsfornemmelser</li>
-            <li>Meditativt arbejde med indre billeder</li>
+            <li>Arbejde med indre billeder og symboler</li>
             <li>Spontan tegning</li>
           </ul>
           <p>Terapien følger ikke en fast plan, men arbejder åbent og kreativt med det, du kommer med, på en
