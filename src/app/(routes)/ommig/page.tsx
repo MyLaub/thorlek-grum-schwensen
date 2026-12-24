@@ -28,7 +28,7 @@ været en central del. Begge dele er med til at sikre dig et kvalificeret forlø
 den private og den offentlige sektor samt fra NGO-arbejde i Danmark og udlandet.</p>
         </Spalte>
         <Spalte>
-          <p>Jeg har været optaget af det indre liv, længe inden jeg begyndte at arbejde som terapeut, og har det seneste årti deltaget i mange længere meditationsretræter i stilhed og fordybelse.</p>
+          <p>Jeg har siden begyndelsen af mine 20'ere været optaget af det indre liv og har det seneste årti deltaget i mange længere meditationsretræter i stilhed og fordybelse.</p>
           <p>I den periode har jeg også boet et år i en ashram, hvor jeg dedikerede mig til yoga og meditation mere intensivt, end hverdagen normalt
 tillader. Under opholdet deltog jeg blandt andet i en retræte på tre måneder, hvor jeg tilbragte en måned i stilhed.  </p>
           <p>Min erfaring med meditation har været en naturlig vej ind i arbejdet som terapeut, og de to dele beriger fortsat hinanden.</p>
