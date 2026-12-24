@@ -36,7 +36,7 @@ export default function Tilgang() {
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>Oplevelsesorienteret drømmearbejde</li>
             <li>Kropsfornemmelser</li>
-            <li>Arbejde med indre billeder og symboler</li>
+            <li>Indre billeder og symboler</li>
             <li>Spontan tegning</li>
           </ul>
           <p>Terapien følger ikke en fast plan, men arbejder åbent og kreativt med det, du kommer med, på en
