@@ -20,6 +20,7 @@ export default function Meditation() {
      billeder={[{ src: "/assets/images/meditation.webp", alt: "Maleri af en mediterende figur foran et træ omgivet af blomster", width: 960, height: 1289 }]}
      >
         <Spalte>
+          <p>Min terapeutiske tilgang giver plads til spontant at vende opmærksomheden indad og undersøge det indre landskab undervejs i samtalen. Det kan fx ske ved at fokusere på en kropsfornemmelse eller et indre billede og lade det udfolde sig.</p>
           <p>Hvis du er interesseret, instruerer jeg gerne i simple meditations-, åndedræts- og afspændingsteknikker, som du
 kan bruge i hverdagen uanset erfaring.</p>
 
@@ -58,7 +59,7 @@ vil lære den under optimale betingelser:</p>
             </li>
           </ul>
           <p>Teknikken varierer en smule mellem de forskellige skoler, men essensen er den samme, og alle kan varmt anbefales. Er du i tvivl
-om, hvilken du skal vælge, hjælper jeg gerne med at finde den, der passer bedst til dig.</p>
+om, hvilken du skal vælge, kan jeg hjælpe med at finde den, der passer bedst til dig.</p>
           <p className="text-sm italic md:text-base">*Jeg er ikke tilknyttet nogen af stederne, og dette er blot en anbefaling, fordi jeg selv har haft glæde af
 deres retræter.</p>
         </Spalte>
