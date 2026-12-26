@@ -25,13 +25,11 @@ kan bruge i hverdagen uanset erfaring.</p>
 
           {/* obs der er her indsat et link til waking up, midt i <p>. alle links åbner automatisk i ny fane/vindue */}
           <p>
-            Som registreret behandler på meditationsappen{" "}
+            Hvis du søger guidede meditationer, kan jeg som registreret behandler på meditationsappen{" "}
             <a href="https://www.wakingup.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-50">
               Waking Up
             </a>{" "}
-            kan jeg give dig et længere gratis
-abonnement, hvis du har lyst til at meditere ved siden af terapien. Appen tilbyder et bredt udvalg af
-guidede meditationer, foredrag og samtaler om meditation og åndelig søgen.
+            give dig et længere gratis abonnement. Ud over et bredt udvalg af meditationer tilbyder appen foredrag og samtaler om meditation og åndelig søgen.
           </p>
           <p>Jeg bruger selv den buddhistiske meditationsteknik vipassana, som betyder "indsigt" eller "at se tingene som de virkelig er".</p>
         </Spalte>
@@ -59,7 +57,7 @@ vil lære den under optimale betingelser:</p>
               (Thailand)
             </li>
           </ul>
-          <p>Teknikken varierer en smule mellem de forskellige skoler, men alle kan varmt anbefales. Er du i tvivl
+          <p>Teknikken varierer en smule mellem de forskellige skoler, men essensen er den samme, og alle kan varmt anbefales. Er du i tvivl
 om, hvilken du skal vælge, hjælper jeg gerne med at finde den, der passer bedst til dig.</p>
           <p className="text-sm italic md:text-base">*Jeg er ikke tilknyttet nogen af stederne, og dette er blot en anbefaling, fordi jeg selv har haft glæde af
 deres retræter.</p>
