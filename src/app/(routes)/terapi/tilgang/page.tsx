@@ -25,7 +25,7 @@ export default function Tilgang() {
         ]}
       >
         <Spalte>
-          <p>Psykoterapi er et fortroligt og fordomsfrit rum, hvor du kan dele det, der fylder hos dig, og få støtte til at arbejde med svære problematikker, som kan virke uløselige eller overvældende på egen hånd. Alt er velkomment.</p>
+          <p>Psykoterapi er et fortroligt og fordomsfrit rum, hvor du kan dele det, der fylder hos dig, og få støtte til at arbejde med svære problematikker, som kan virke uløselige eller overvældende på egen hånd.</p>
      <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi. </p>
       <p>Det giver plads til en dybdegående proces, der spænder fra dine umiddelbare oplevelse her og nu til de ubevidste dynamikker, der præger dit liv.</p>
  
@@ -35,7 +35,7 @@ export default function Tilgang() {
           <p>I praksis betyder det, at den terapeutiske samtale kan inddrage:</p>
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>Oplevelsesorienteret drømmearbejde</li>
-            <li>Kropsfornemmelser</li>
+            <li>Kropssansninger</li>
             <li>Indre billed- og symbolarbejde</li>
             <li>Spontan tegning</li>
           </ul>
