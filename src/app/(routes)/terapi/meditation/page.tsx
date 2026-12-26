@@ -16,7 +16,7 @@ export default function Meditation() {
       <StabletSektion
         id="meditation"
         label="Meditation"
-        intro="Meditation kan være et nyttigt supplement til terapien og kan bruges både i sessionerne og i hverdagen til at integrere og arbejde videre med det, der åbner sig. Det er dog meget mere end et terapeutisk redskab. Nedenfor finder du inspiration og anbefalinger, hvis du søger vejledning i meditation."
+        intro="Meditation kan være et nyttigt supplement til psykoterapi og kan bruges i hverdagen til at arbejde med det, der åbner sig i sessionerne. Det er dog meget mere end et terapeutisk redskab. Nedenfor finder du inspiration og anbefalinger, hvis du søger vejledning i meditation."
      billeder={[{ src: "/assets/images/meditation.webp", alt: "Maleri af en mediterende figur foran et træ omgivet af blomster", width: 960, height: 1289 }]}
      >
         <Spalte>
@@ -36,7 +36,7 @@ kan bruge i hverdagen uanset erfaring.</p>
 
         <Spalte>
           <p>Jeg anbefaler følgende retræter*, hvis du
-vil lære den under optimale betingelser:</p>
+vil lære teknikken under optimale betingelser:</p>
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>
               <a href="https://indsigtsmeditation.dk" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-50">
