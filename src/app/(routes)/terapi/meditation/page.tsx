@@ -57,7 +57,7 @@ vil lære den under optimale betingelser:</p>
               (Thailand)
             </li>
           </ul>
-          <p>Teknikken varierer en smule mellem de forskellige skoler, men alle kan varmt anbefales. Er du i tvivl
+          <p>Teknikken varierer en smule mellem de forskellige skoler, men essensen er den samme, og alle kan varmt anbefales. Er du i tvivl
 om, hvilken du skal vælge, hjælper jeg gerne med at finde den, der passer bedst til dig.</p>
           <p className="text-sm italic md:text-base">*Jeg er ikke tilknyttet nogen af stederne, og dette er blot en anbefaling, fordi jeg selv har haft glæde af
 deres retræter.</p>
