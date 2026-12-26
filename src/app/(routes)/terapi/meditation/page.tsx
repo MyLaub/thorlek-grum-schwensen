@@ -16,11 +16,11 @@ export default function Meditation() {
       <StabletSektion
         id="meditation"
         label="Meditation"
-        intro="Meditation kan være et nyttigt supplement til terapien og kan bl.a. bruges til at integrere og arbejde videre med det, der åbner sig i sessionerne. Det er dog mere end et terapeutisk redskab. Nedenfor finder du inspiration og anbefalinger, hvis du søger vejledning i meditation."
+        intro="Meditation kan være et nyttigt supplement til terapien. Den kan bruges både undervejs i samtalen og til at integrere og arbejde videre med det, der åbner sig i sessionerne. Den er dog mere end et terapeutisk redskab. Nedenfor finder du inspiration og anbefalinger, hvis du søger vejledning i meditation."
      billeder={[{ src: "/assets/images/meditation.webp", alt: "Maleri af en mediterende figur foran et træ omgivet af blomster", width: 960, height: 1289 }]}
      >
         <Spalte>
-          <p>Min terapeutiske tilgang giver plads til spontant at vende opmærksomheden indad og undersøge det indre landskab undervejs i samtalen.</p>
+          <p>Min terapeutiske tilgang giver plads til spontant at vende opmærksomheden indad og undersøge det indre landskab undervejs i sessionerne.</p>
           <p>Hvis du er interesseret, instruerer jeg gerne i simple meditations-, åndedræts- og afspændingsteknikker, som du
 kan bruge i hverdagen uanset erfaring.</p>
 
