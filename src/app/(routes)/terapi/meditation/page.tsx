@@ -16,7 +16,7 @@ export default function Meditation() {
       <StabletSektion
         id="meditation"
         label="Meditation"
-        intro="Meditation kan være et nyttigt supplement til terapien og kan bl.a. bruges til at integrere og arbejde videre med det, der åbner sig i sessionerne. I virkeligheden er det dog meget mere end et terapeutisk redskab. Nedenfor finder du inspiration og anbefalinger, hvis du søger vejledning i meditation."
+        intro="Meditation kan være et nyttigt supplement til terapien og kan bl.a. bruges til at integrere og arbejde videre med det, der åbner sig i sessionerne. Den meditative opmærksomhed kan også anvendes i terapien til fx at arbejde med en kropsfornemmelse eller et indre billede. I virkeligheden er det dog meget mere end et terapeutisk redskab. Nedenfor finder du inspiration og anbefalinger, hvis du søger vejledning i meditation."
      billeder={[{ src: "/assets/images/meditation.webp", alt: "Maleri af en mediterende figur foran et træ omgivet af blomster", width: 960, height: 1289 }]}
      >
         <Spalte>
