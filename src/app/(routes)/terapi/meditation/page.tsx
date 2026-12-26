@@ -32,11 +32,12 @@ kan bruge i hverdagen uanset erfaring.</p>
             give dig et længere gratis abonnement. Ud over et bredt udvalg af meditationer tilbyder appen foredrag og samtaler om meditation og åndelig søgen.
           </p>
           <p>Jeg bruger selv den buddhistiske meditationsteknik vipassana, som betyder "indsigt" eller "at se tingene som de virkelig er".</p>
-          <p>Jeg anbefaler følgende retræter*, hvis du
-vil lære teknikken under optimale betingelser:</p>
+         
         </Spalte>
 
         <Spalte>
+          <p>Jeg anbefaler følgende retræter*, hvis du
+vil lære teknikken under optimale betingelser:</p>
           <ul className="list-['-_'] space-y-2 pl-3">
             <li>
               <a href="https://indsigtsmeditation.dk" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-50">
