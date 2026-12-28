@@ -76,7 +76,7 @@ export default function Droemmearbejde() {
 
         <Spalte>
           <p>Om du vil have drømmene med i terapien, er op til dig, men min erfaring er, at de kan være en værdifuld del af processen.</p>
-            <p>Ved at give direkte adgang til følelser og erkendelser, som det ellers kan tage længere tid at få kontakt til, understøtter de en dybdegående forandring.</p>
+            <p>Ved at give adgang til følelser og erkendelser, som det ellers kan tage længere tid at få kontakt til, understøtter de en dybdegående forandring.</p>
           <p>Har du svært ved at huske dine drømme, vil det ofte blive nemmere, når du beslutter dig for at arbejde
 med dem i terapien. Jeg kan også give dig nogle simple teknikker, der gør dem nemmere at huske.</p>
        
