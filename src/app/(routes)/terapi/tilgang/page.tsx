@@ -25,8 +25,7 @@ export default function Tilgang() {
         ]}
       >
         <Spalte>
-          <p>Psykoterapi er et fortroligt rum, hvor du kan dele alt det, der fylder hos dig.</p>
-            <p>Du kan få hjælp til at arbejde med svære problematikker, som kan virke overvældende eller uløselige på egen hånd.</p>
+          <p>Psykoterapi er et fortroligt rum, hvor du kan dele alt det, der fylder hos dig. Du kan få hjælp til at arbejde med svære problematikker, som kan virke overvældende eller uløselige på egen hånd.</p>
      <p>Jeg har en oplevelsesorienteret tilgang og bruger primært metoder fra jungiansk psykoterapi og gestaltterapi.</p>
       <p>Det understøtter en dybdegående proces, hvor vi arbejder med ubevidste dynamikker og her og nu-oplevelser i krop og sind.</p>
  
