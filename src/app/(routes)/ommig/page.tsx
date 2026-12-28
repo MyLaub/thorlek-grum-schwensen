@@ -15,11 +15,11 @@ export default function OmMig() {
       <StabletSektion
         id="baggrund"
         label="Baggrund"
-        intro="Jeg er psykoterapeut under uddannelse og har klinik på Østerbro i København. Jeg har arbejdet med klienter siden 2025, både i egen praksis og som fast terapeut i en frivillig organisation, der hjælper mennesker i svære livssituationer. Det har givet mig erfaring i at arbejde med mennesker med mange forskellige baggrunde og udfordringer."
+        intro="Jeg er psykoterapeut under uddannelse med klinik på Østerbro i København. Jeg har arbejdet med klienter siden 2025, både i egen praksis og som fast terapeut i en frivillig organisation, der hjælper mennesker i svære livssituationer. Det har givet mig erfaring i at arbejde med mennesker med mange forskellige baggrunde og udfordringer."
         billeder={[{ src: "/assets/images/thorlek.webp", alt: "Portræt af Thorlek Grum-Schwensen" }]}
       >
         <Spalte>
-          <p>Jeg er født i 1995 og går på sidste år af Vedfelt Instituttets fireårige psykoterapeutuddannelse.</p>
+          <p>Jeg er født i 1995 og er igang med det sidste år af Vedfelt Instituttets fireårige psykoterapeutuddannelse.</p>
             <p>I forbindelse med mit terapeutiske arbejde modtager jeg jævnligt supervision hos
 erfarne terapeuter. Derudover har jeg gennem mange år gået i egenterapi, hvor drømmearbejde har
 været en central del. Begge dele er med til at sikre dig et kvalificeret forløb.
