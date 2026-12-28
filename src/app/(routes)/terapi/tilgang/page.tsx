@@ -17,7 +17,7 @@ export default function Tilgang() {
       <StabletSektion
         id="tilgang"
         label="Tilgang"
-        intro="Jeg tilbyder integrativ psykoterapi, der favner både akutte udfordringer og tidlige traumer og prægninger, som
+        intro="Jeg tilbyder psykoterapi, der favner både akutte udfordringer og tidlige traumer og prægninger, som
  trækker tråde ind i nutiden. Jeg er særligt trænet i at arbejde terapeutisk med sammenhængen mellem krop, bevidsthed, drømme og følelsesliv."
         billeder={[
           { src: "/assets/images/Lundingsgade-10.webp", alt: "Terapirummet med to lænestole, whiteboard og malerier", width: 800, height: 600 },
