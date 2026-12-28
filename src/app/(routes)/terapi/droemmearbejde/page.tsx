@@ -70,7 +70,8 @@ export default function Droemmearbejde() {
         <Spalte>
           <p>Terapeutisk drømmearbejde er et effektivt redskab til at få adgang til information fra dit ubevidste.</p> 
             <p>Drømmene kan pege på uforløste oplevelser og følelser og rummer både nye perspektiver og udviklingsmuligheder.</p>
-          <p>Ved at arbejde videre med dem i terapien kan du blive klogere på drømmenes budskaber og derigennem få en større forståelse af dit følelsesliv og din livshistorie. Når de følelser, der er knyttet til oplevelserne i drømmene, får plads, kan det samtidig være meget forløsende.</p>
+          <p>Ved at arbejde videre med dem i terapien kan du blive klogere på drømmenes budskaber og derigennem få en større forståelse af dit følelsesliv og din livshistorie.</p> 
+            <p>Når de følelser, der er knyttet til oplevelserne i drømmene, får plads, kan det samtidig være meget forløsende.</p>
         </Spalte>
 
         <Spalte>
