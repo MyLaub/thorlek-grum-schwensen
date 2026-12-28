@@ -68,14 +68,12 @@ export default function Droemmearbejde() {
         billeder={[{ src: "/assets/images/droemme.webp", alt: "Maleri af en hvid og en sort svane, der mødes ved en vandret linje", width: 960, height: 966 }]}
       >
         <Spalte>
-          <p>At inddrage dine drømme i psykoterapi er et effektiv redskab til at arbejde med information fra dit ubevidste. 
-            Drømmene rummer nye perspektiver og udviklingsmuligheder og kan give en dybere forståelse af dig selv og din livshistorie.</p>
-          <p>Jeg arbejder primært ud fra en oplevelsesorienteret tilgang med udgangspunkt i de associationer og følelser, drømmene vækker i dig.</p>
+          <p>Terapeutisk drømmearbejde er et effektivt redskab til at få adgang til information fra dit ubevidste. Drømmene kan pege på uforløste oplevelser og følelser og rummer både nye perspektiver og udviklingsmuligheder.</p>
+          <p>Ved at arbejde videre med dem i terapien kan du blive klogere på drømmenes budskaber og derigennem få en større forståelse af dit følelsesliv og din livshistorie. Når de følelser, der er knyttet til oplevelserne i drømmene, får plads, kan det samtidig være meget forløsende.</p>
         </Spalte>
 
         <Spalte>
-          <p>Om du vil have drømmene med i terapien, er op til
-dig, men min erfaring er, at de kan være en værdifuld del af processen.</p>
+          <p>Om du vil have drømmene med i terapien, er op til dig, men min erfaring er, at de kan være en værdifuld del af processen og understøtte en dybdegående forandring. De kan give direkte adgang til følelser og erkendelser, som det ellers kan tage længere tid at få kontakt til.</p>
           <p>Har du svært ved at huske dine drømme, vil det ofte blive nemmere, når du beslutter dig for at arbejde
 med dem i terapien. Jeg kan også give dig nogle simple teknikker, der gør dem nemmere at huske.</p>
        
