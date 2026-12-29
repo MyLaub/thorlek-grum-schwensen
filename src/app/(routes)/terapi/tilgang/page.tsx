@@ -26,8 +26,8 @@ export default function Tilgang() {
       >
         <Spalte>
           <p>Psykoterapi er et fortroligt rum, hvor du kan dele alt det, der fylder hos dig. Du kan få hjælp til at arbejde med svære problematikker, som kan virke overvældende eller uløselige på egen hånd.</p>
-     <p>Jeg har en oplevelsesorienteret tilgang og bruger primært metoder fra jungiansk psykoterapi og gestaltterapi.</p>
-      <p>Det understøtter en dybdegående proces, hvor vi arbejder med ubevidste dynamikker og her og nu-oplevelser i krop og sind.</p>
+     <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi.</p>
+      <p>Det understøtter en proces, hvor vi tager udgangspunkt i, hvordan tingene opleves her og nu undervejs i samtalen, og undersøger de ubevidste dynamikker og dybereliggende årsager, der kan ligge bag dine udfordringer.</p>
  
         </Spalte>
 
