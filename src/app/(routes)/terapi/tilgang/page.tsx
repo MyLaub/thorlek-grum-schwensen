@@ -26,8 +26,8 @@ export default function Tilgang() {
       >
         <Spalte>
           <p>Terapi er et fortroligt rum, hvor du kan dele alt det, der fylder hos dig, og få hjælp til svære problematikker, som kan virke overvældende eller uløselige på egen hånd.</p>
-     <p>Jeg har en oplevelsesorienteret tilgang med afsæt i en dybdepsykologisk forståelse. Det betyder, at vi lægger vægt på, hvordan du oplever tingene her og nu undervejs i samtalen, og undersøger de ubevidste dynamikker, der præger dit liv.</p>
-     <p>Terapien retter sig mod de dybereliggende årsager til det, der føles svært, og jeg stræber efter at understøtte en positiv udvikling, der rækker under overfladen.</p>
+     <p>Jeg har en oplevelsesorienteret tilgang med afsæt i en dybdepsykologisk forståelse. Det betyder, at vi lægger vægt på, hvordan du oplever tingene her og nu, og undersøger de ubevidste dynamikker og erfaringer, der præger dit liv.</p>
+     <p>Målet er at understøtte en positiv udvikling, der rækker under overfladen.</p>
         </Spalte>
 
         <Spalte>
