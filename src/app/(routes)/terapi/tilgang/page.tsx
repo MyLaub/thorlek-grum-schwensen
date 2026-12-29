@@ -27,8 +27,8 @@ export default function Tilgang() {
         <Spalte>
           <p>Psykoterapi er et fortroligt rum, hvor du kan dele alt det, der fylder hos dig. Du kan få hjælp til at arbejde med svære problematikker, som kan virke overvældende eller uløselige på egen hånd.</p>
      <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi.</p>
-      <p>Det understøtter en proces, hvor vi tager udgangspunkt i, hvordan tingene opleves her og nu undervejs i samtalen, og undersøger de ubevidste dynamikker og dybereliggende årsager, der kan ligge bag dine udfordringer.</p>
- 
+      <p>Jeg følger ikke en fast plan, men arbejder åbent og kreativt med det, du kommer med, på en
+måde, der giver mening for dig.</p>
         </Spalte>
 
         <Spalte>
@@ -39,8 +39,6 @@ export default function Tilgang() {
             <li>Indre billed- og symbolarbejde</li>
             <li>Spontan tegning</li>
           </ul>
-          <p>Terapien følger ikke en fast plan, men arbejder åbent og kreativt med det, du kommer med, på en
-måde, der giver mening for dig.</p>
         </Spalte>
           <Link href="/ommig#terapeutisk-grundlag" className="text-sm uppercase tracking-wide transition-opacity hover:opacity-50 md:col-span-2 md:text-base">
     Læs mere<span className="sr-only"> om mit terapeutiske grundlag</span> <span aria-hidden="true">→</span>
