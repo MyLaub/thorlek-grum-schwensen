@@ -39,7 +39,7 @@ export default function Tilgang() {
             <li>Spontan tegning</li>
           </ul>
           <p>Jeg følger ikke en fast plan, men arbejder åbent med det, du kommer med, på en
-+måde, der giver mening for dig.</p>
+måde, der giver mening for dig.</p>
         </Spalte>
           <Link href="/ommig#terapeutisk-grundlag" className="text-sm uppercase tracking-wide transition-opacity hover:opacity-50 md:col-span-2 md:text-base">
     Læs mere<span className="sr-only"> om mit terapeutiske grundlag</span> <span aria-hidden="true">→</span>
