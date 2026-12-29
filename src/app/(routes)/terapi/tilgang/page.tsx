@@ -26,7 +26,8 @@ export default function Tilgang() {
       >
         <Spalte>
           <p>Terapi er et fortroligt rum, hvor du kan dele alt det, der fylder hos dig, og få hjælp til svære problematikker, som kan virke overvældende eller uløselige på egen hånd.</p>
-     <p>Min tilgang placerer sig i krydsfeltet mellem dybdepsykologi og fænomenologi og bygger primært på jungiansk psykoterapi og gestaltterapi.</p>
+     <p>Jeg har en oplevelsesorienteret tilgang med afsæt i en dybdepsykologisk forståelse. Det betyder, at vi lægger vægt på, hvordan du oplever tingene her og nu undervejs i samtalen, og undersøger de ubevidste dynamikker, der præger dit liv.</p>
+     <p>Terapien retter sig mod de dybereliggende årsager til det, der føles svært, og jeg stræber efter at understøtte en positiv udvikling, der rækker under overfladen.</p>
         </Spalte>
 
         <Spalte>
@@ -37,6 +38,8 @@ export default function Tilgang() {
             <li>Indre billed- og symbolarbejde</li>
             <li>Spontan tegning</li>
           </ul>
+          <p>Jeg følger ikke en fast plan, men arbejder åbent med det, du kommer med, på en
++måde, der giver mening for dig.</p>
         </Spalte>
           <Link href="/ommig#terapeutisk-grundlag" className="text-sm uppercase tracking-wide transition-opacity hover:opacity-50 md:col-span-2 md:text-base">
     Læs mere<span className="sr-only"> om mit terapeutiske grundlag</span> <span aria-hidden="true">→</span>
